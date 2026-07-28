@@ -1,0 +1,77 @@
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #F8F5EC;
+}
+
+.bg-crema { background-color: #FBF6EA; }
+.text-oscuro { color: #151004; }
+.text-dorado-oscuro { color: #6B5214; }
+
+
+.tarjeta-login {
+    max-width: 1180px;
+    min-height: 660px;
+}
+
+.imagen-login {
+    min-height: 600px;
+}
+
+.enlace-regreso {
+    color: #96721D;
+    transition: color 0.2s ease;
+}
+
+.enlace-regreso:hover {
+    color: #151004;
+}
+
+
+.form-control-custom {
+    background-color: #FBF6EA;
+    border: 1px solid #96721D;
+    color: #151004;
+    font-size: 14px;
+    padding: 10px 15px;
+}
+
+.form-control-custom:focus {
+    border-color: #6B5214;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 0.2rem rgba(150, 114, 29, 0.25);
+}
+
+.form-control-custom::placeholder {
+    color: #B9B7B1;
+    font-weight: 600;
+}
+
+.btn-principal {
+    background-color: #E2BF69;
+    color: #151004;
+    transition: 0.2s;
+}
+
+.btn-principal:hover { background-color: #DAAC3E; color: #151004; }
+.btn-principal:active { transform: translateY(2px); }
+
+.btn-secundario {
+    background-color: #F3E3BF;
+    border: 1px solid #96721D;
+    color: #151004;
+    transition: 0.2s;
+}
+
+.btn-secundario:hover { background-color: #EBD194; color: #151004; }
+
+
+.enlace-olvido { color: #151004; }
+.enlace-olvido:hover { text-decoration: underline; }
+
+@media (max-width: 768px) {
+    .imagen-login {
+        min-height: 250px;
+        height: 250px;
+    }
+}

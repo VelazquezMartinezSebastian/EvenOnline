@@ -1,0 +1,62 @@
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #FBF6EA;
+    color: #151004;
+    min-height: 100vh;
+}
+
+.bg-dorado { background-color: #E2BF69; }
+.bg-crema { background-color: #F3E3BF; }
+.text-dorado-oscuro { color: #6B5214; }
+.border-dorado { border-color: #96721D !important; }
+
+.btn-personalizado {
+    background-color: #EBD194;
+    border: 1px solid #96721D;
+    color: #151004;
+    transition: background-color 0.2s;
+}
+.btn-personalizado:hover { background-color: #DAAC3E; color: #000; }
+
+.btn-descubrir {
+    background-color: #151004;
+    color: #FBF6EA;
+    transition: 0.2s;
+}
+.btn-descubrir:hover { background-color: #40310C; color: #fff; }
+
+.seccion-buscador { margin-top: -20px; }
+.grupo-input input {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+.separador-linea {
+    width: 1px;
+    height: 25px;
+    background-color: #EBD194;
+}
+
+
+.tarjeta-evento {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-color: #F3E3BF !important;
+}
+.tarjeta-evento:hover {
+    transform: translateY(-5px);
+    border-color: #DAAC3E !important;
+    box-shadow: 0 6px 15px rgba(64, 49, 12, 0.2);
+}
+.imagen-lugar { height: 200px; }
+
+.enlaces-pie a { color: #151004; }
+.enlaces-pie a:hover {
+    color: #96721D;
+    text-decoration: underline !important;
+}
+
+
+@media (max-width: 768px) {
+    .separador-linea { display: none; }
+}

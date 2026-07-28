@@ -1,0 +1,71 @@
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #F8F5EC;
+}
+
+.bg-crema { background-color: #FBF6EA !important; }
+.text-oscuro { color: #151004; }
+.text-dorado-oscuro { color: #6B5214; }
+
+
+.tarjeta-registro {
+    max-width: 1180px;
+    min-height: 660px;
+}
+
+.imagen-registro {
+    min-height: 660px;
+}
+
+.form-control-custom {
+    background-color: #FBF6EA;
+    border: 1px solid #96721D;
+    color: #151004;
+    font-size: 13px;
+    padding: 10px 14px;
+    transition: all 0.2s ease;
+}
+
+.form-control-custom:focus {
+    border-color: #6B5214;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 5px rgba(150, 114, 29, 0.4);
+    outline: none;
+}
+
+.form-control-custom::placeholder {
+    color: #B9B7B1;
+    font-weight: 500;
+}
+
+
+.btn-crear {
+    background-color: #E2BF69;
+    color: #151004;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-crear:hover {
+    background-color: #DAAC3E;
+    color: #151004;
+}
+
+
+.enlace-custom {
+    color: #151004;
+    transition: 0.2s;
+}
+
+.enlace-custom:hover {
+    text-decoration: underline !important;
+}
+
+
+@media (max-width: 768px) {
+    .imagen-registro {
+        min-height: 220px;
+        height: 220px;
+    }
+}

@@ -1,0 +1,76 @@
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #F8F5EC;
+}
+
+.bg-crema { background-color: #FBF6EA !important; }
+.text-oscuro { color: #151004; }
+.text-dorado-oscuro { color: #6B5214; }
+
+
+.tarjeta-recuperar {
+    max-width: 1180px;
+    min-height: 660px;
+}
+
+.imagen-recuperar {
+    min-height: 660px;
+}
+
+.imagen-candado {
+    width: 110px;
+    height: auto;
+}
+
+
+.form-control-custom {
+    background-color: #FBF6EA;
+    border: 1px solid #C4A562;
+    color: #151004;
+    font-size: 14px;
+    padding: 10px 15px;
+    transition: all 0.2s ease;
+}
+
+.form-control-custom:focus {
+    border-color: #96721D;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 5px rgba(150, 114, 29, 0.3);
+    outline: none;
+}
+
+.form-control-custom::placeholder {
+    color: #B9B7B1;
+    font-weight: 500;
+}
+
+
+.btn-recuperar {
+    background-color: #EBD194;
+    border: 1px solid #C4A562;
+    color: #151004;
+    transition: 0.2s;
+}
+
+.btn-recuperar:hover {
+    background-color: #E2BF69;
+    color: #151004;
+}
+
+.enlace-regreso {
+    color: #151004;
+    transition: 0.2s;
+}
+
+.enlace-regreso:hover {
+    text-decoration: underline !important;
+}
+
+
+@media (max-width: 768px) {
+    .imagen-recuperar {
+        min-height: 250px;
+        height: 250px;
+    }
+}
